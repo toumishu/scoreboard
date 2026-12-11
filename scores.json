@@ -1,7 +1,9 @@
 {
  "season": "December 2026",
  "updated": "2026-12-11",
- "weeks": [],
+ "weeks": [
+  "Week 1"
+ ],
  "tiers": [
   {
    "id": "A",
@@ -17,5 +19,12 @@
    "min": 0
   }
  ],
- "players": []
+ "players": [
+  {
+   "u": "toumishu",
+   "pts": [
+    17
+   ]
+  }
+ ]
 }
