@@ -1,0 +1,21 @@
+{
+ "season": "December 2026",
+ "updated": "2026-12-11",
+ "weeks": [],
+ "tiers": [
+  {
+   "id": "A",
+   "min": 140,
+   "max": 220
+  },
+  {
+   "id": "B",
+   "min": 60
+  },
+  {
+   "id": "C",
+   "min": 0
+  }
+ ],
+ "players": []
+}
